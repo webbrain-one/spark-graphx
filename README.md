@@ -79,7 +79,7 @@ tuple of vertex id and lowest vertex id in a component.
 ### Running
 Launching with `SBT`:
 
-`sbt runMain com.github.graphx.pregel.ssp.demo.ShortestPathProblemDemo`
+`sbt "runMain com.github.graphx.pregel.ssp.demo.ShortestPathProblemDemo"`
 
 ### Graph storing/representation
 Social graph is represented in the next form: `one user -> multiple friends`
